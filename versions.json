@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T08:30:29+09:00",
+  "checkedAt": "2026-12-01T16:54:01+09:00",
   "items": [
     {
       "no": 1,
@@ -84,8 +84,8 @@
     {
       "no": 7,
       "name": "Microsoft OLE DB Driver for SQL Server",
-      "version": "18.7.6",
-      "releaseDate": "2026/10/09",
+      "version": "18.7.7",
+      "releaseDate": "2026/11/30",
       "sources": [
         {
           "label": "Microsoft公式リリースノート（18系列）",
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.42.6（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/11/29",
+      "version": "2.43.0（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/01",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.42.6"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.0"
         },
         {
           "label": "AWS公式変更履歴",
@@ -412,12 +412,12 @@
     {
       "no": 32,
       "name": "Microsoft JDBC Driver for SQL Server",
-      "version": "13.6.2（正式版。公式リリースノートは13.6.0／2026/09/10の掲載）",
-      "releaseDate": "2026/11/02",
+      "version": "13.6.3（正式版。公式リリースノートは13.6.0／2026/09/10の掲載）",
+      "releaseDate": "2026/12/01",
       "sources": [
         {
           "label": "Microsoft公式GitHubリリース",
-          "url": "https://github.com/microsoft/mssql-jdbc/releases/tag/v13.6.2"
+          "url": "https://github.com/microsoft/mssql-jdbc/releases/tag/v13.6.3"
         },
         {
           "label": "Microsoft公式リリースノート",
