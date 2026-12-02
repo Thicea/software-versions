@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T23:36:28+09:00",
+  "checkedAt": "2026-12-03T08:30:23+09:00",
   "items": [
     {
       "no": 1,
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.43.1（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/01",
+      "version": "2.43.2（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/02",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.1"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.2"
         },
         {
           "label": "AWS公式変更履歴",
