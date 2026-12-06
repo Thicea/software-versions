@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T08:30:27+09:00",
+  "checkedAt": "2026-12-07T08:36:01+09:00",
   "items": [
     {
       "no": 1,
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.43.2（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/02",
+      "version": "2.43.3（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/04",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.2"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.3"
         },
         {
           "label": "AWS公式変更履歴",
@@ -176,19 +176,11 @@
     {
       "no": 14,
       "name": "aws-cfn-bootstrap",
-      "version": "2.0-42（英語・中国向け英語。日本語は2.0-41／2026/09/24。公式掲載差異あり）",
+      "version": "2.0-42",
       "releaseDate": "2026/10/20",
       "sources": [
         {
-          "label": "グローバル英語：2.0-42",
-          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/releasehistory-aws-cfn-bootstrap.html"
-        },
-        {
-          "label": "中国向け英語：2.0-42",
-          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/TemplateReference/releasehistory-aws-cfn-bootstrap.html"
-        },
-        {
-          "label": "日本語：2.0-41",
+          "label": "日本語：2.0-42",
           "url": "https://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/TemplateReference/releasehistory-aws-cfn-bootstrap.html"
         }
       ]
