@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T14:47:05+09:00",
+  "checkedAt": "2026-12-09T11:53:54+09:00",
   "items": [
     {
       "no": 1,
@@ -36,7 +36,7 @@
     {
       "no": 3,
       "name": "Microsoft Visual C++ 2015-2022 Redistributable (x86)",
-      "version": "14.52.37029.0",
+      "version": "14.52.37025.0",
       "releaseDate": "未確認",
       "sources": [
         {
@@ -48,7 +48,7 @@
     {
       "no": 4,
       "name": "Microsoft Visual C++ 2015-2022 Redistributable (x64)",
-      "version": "14.52.37029.0",
+      "version": "14.52.37025.0",
       "releaseDate": "未確認",
       "sources": [
         {
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.43.4（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/07",
+      "version": "2.43.5（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/08",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.4"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.5"
         },
         {
           "label": "AWS公式変更履歴",
@@ -320,12 +320,12 @@
     {
       "no": 26,
       "name": "Windows Server 2022",
-      "version": "KB5136487（OSビルド 20348.5873、帯域外更新）",
-      "releaseDate": "2026/11/13",
+      "version": "KB5133464（OSビルド 20348.6016）",
+      "releaseDate": "2026/12/08",
       "sources": [
         {
           "label": "Microsoft公式KB",
-          "url": "https://support.microsoft.com/ja-jp/servicing/os/windows-server/2026/11/kb5136487-windows-server-2022-update"
+          "url": "https://support.microsoft.com/ja-jp/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update"
         },
         {
           "label": "Windows Server 2022公式更新履歴",
@@ -336,8 +336,8 @@
     {
       "no": 27,
       "name": "Office LTSC 2024",
-      "version": "バージョン 2611（ビルド 20625.20174）",
-      "releaseDate": "2026/12/01",
+      "version": "バージョン 2611（ビルド 20625.20206）",
+      "releaseDate": "2026/12/08",
       "sources": [
         {
           "label": "Microsoft公式Office LTSC 2024更新履歴",
@@ -376,9 +376,13 @@
     {
       "no": 30,
       "name": "SQL Server 2022 CU＋GDR",
-      "version": "該当更新なし（最新CU28系統のCU＋GDRは公式一覧に掲載なし）",
-      "releaseDate": "未確認",
+      "version": "CU28＋GDR／KB5133578／ビルド 16.0.4335.5",
+      "releaseDate": "2026/12/08",
       "sources": [
+        {
+          "label": "Microsoft公式CU28向けセキュリティ更新",
+          "url": "https://support.microsoft.com/en-us/servicing/sql/sql-server-2022/cumulative-update/kb5133578-cu28-gdr-december-2026"
+        },
         {
           "label": "Microsoft公式2022ビルド一覧",
           "url": "https://support.microsoft.com/ja-jp/servicing/sql/sql-server-2022/kb5023451-build-versions"
@@ -388,12 +392,12 @@
     {
       "no": 31,
       "name": "SQL Server 2022 GDR",
-      "version": "GDR／KB5132747／ビルド 16.0.1220.3",
-      "releaseDate": "2026/11/10",
+      "version": "GDR／KB5136059／ビルド 16.0.1230.4",
+      "releaseDate": "2026/12/08",
       "sources": [
         {
           "label": "Microsoft公式GDR記事",
-          "url": "https://support.microsoft.com/ja-jp/servicing/sql/sql-server-2022/general-distribution-release/kb5132747-november-2026"
+          "url": "https://support.microsoft.com/en-us/servicing/sql/sql-server-2022/general-distribution-release/kb5136059-december-2026"
         },
         {
           "label": "Microsoft公式2022ビルド一覧",
@@ -404,7 +408,7 @@
     {
       "no": 32,
       "name": "Microsoft JDBC Driver for SQL Server",
-      "version": "13.6.3（正式版。公式リリースノートは13.6.0／2026/09/10の掲載）",
+      "version": "13.6.3（正式版）",
       "releaseDate": "2026/12/01",
       "sources": [
         {
@@ -420,12 +424,12 @@
     {
       "no": 33,
       "name": ".NET Framework 3.5および4.8の累積的な更新プログラム",
-      "version": "KB5127687（Windows Server 2022向け.NET Framework 3.5／4.8）",
-      "releaseDate": "2026/10/13",
+      "version": "KB5137287（Windows Server 2022向け.NET Framework 3.5／4.8）",
+      "releaseDate": "2026/12/08",
       "sources": [
         {
           "label": "Microsoft公式3.5／4.8向けKB",
-          "url": "https://support.microsoft.com/ja-jp/servicing/dotnetframework/microsoft-server/2022/2026/10/october-13-2026-5127687"
+          "url": "https://support.microsoft.com/ja-jp/servicing/dotnetframework/microsoft-server/2022/2026/12/december-8-2026-5137287"
         }
       ]
     }
