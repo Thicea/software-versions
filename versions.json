@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T11:53:54+09:00",
+  "checkedAt": "2026-12-10T16:05:47+09:00",
   "items": [
     {
       "no": 1,
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.43.5（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/08",
+      "version": "2.43.6（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/09",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.5"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.6"
         },
         {
           "label": "AWS公式変更履歴",
@@ -381,7 +381,7 @@
       "sources": [
         {
           "label": "Microsoft公式CU28向けセキュリティ更新",
-          "url": "https://support.microsoft.com/en-us/servicing/sql/sql-server-2022/cumulative-update/kb5133578-cu28-gdr-december-2026"
+          "url": "https://support.microsoft.com/ja-jp/servicing/sql/sql-server-2022/cumulative-update/kb5133578-cu28-gdr-december-2026"
         },
         {
           "label": "Microsoft公式2022ビルド一覧",
@@ -397,7 +397,7 @@
       "sources": [
         {
           "label": "Microsoft公式GDR記事",
-          "url": "https://support.microsoft.com/en-us/servicing/sql/sql-server-2022/general-distribution-release/kb5136059-december-2026"
+          "url": "https://support.microsoft.com/ja-jp/servicing/sql/sql-server-2022/general-distribution-release/kb5136059-december-2026"
         },
         {
           "label": "Microsoft公式2022ビルド一覧",
