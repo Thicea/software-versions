@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T16:05:47+09:00",
+  "checkedAt": "2026-12-11T17:39:36+09:00",
   "items": [
     {
       "no": 1,
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.43.6（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/09",
+      "version": "2.43.7（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/10",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.6"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.43.7"
         },
         {
           "label": "AWS公式変更履歴",
@@ -320,12 +320,12 @@
     {
       "no": 26,
       "name": "Windows Server 2022",
-      "version": "KB5133464（OSビルド 20348.6016）",
-      "releaseDate": "2026/12/08",
+      "version": "KB5143584（OSビルド 20348.6019、帯域外更新）",
+      "releaseDate": "2026/12/10",
       "sources": [
         {
           "label": "Microsoft公式KB",
-          "url": "https://support.microsoft.com/ja-jp/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update"
+          "url": "https://support.microsoft.com/ja-jp/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update"
         },
         {
           "label": "Windows Server 2022公式更新履歴",
@@ -348,8 +348,8 @@
     {
       "no": 28,
       "name": "Microsoft Edge【Stableチャネル】",
-      "version": "158.0.4370.61（Stable）",
-      "releaseDate": "2026/12/03",
+      "version": "159.0.4402.55（Stable）",
+      "releaseDate": "2026/12/10",
       "sources": [
         {
           "label": "Microsoft公式Stableリリースノート",
