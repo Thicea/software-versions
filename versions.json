@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T08:30:18+09:00",
+  "checkedAt": "2026-12-21T08:30:19+09:00",
   "items": [
     {
       "no": 1,
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.44.3（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/17",
+      "version": "2.44.5（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/18",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.44.3"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.44.5"
         },
         {
           "label": "AWS公式変更履歴",
@@ -176,9 +176,17 @@
     {
       "no": 14,
       "name": "aws-cfn-bootstrap",
-      "version": "2.0-42",
-      "releaseDate": "2026/10/20",
+      "version": "2.0-43（英語・中国向け英語。日本語は2.0-42／2026/10/20。公式掲載差異あり）",
+      "releaseDate": "2026/12/17",
       "sources": [
+        {
+          "label": "グローバル英語：2.0-43",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/releasehistory-aws-cfn-bootstrap.html"
+        },
+        {
+          "label": "中国向け英語：2.0-43",
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/TemplateReference/releasehistory-aws-cfn-bootstrap.html"
+        },
         {
           "label": "日本語：2.0-42",
           "url": "https://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/TemplateReference/releasehistory-aws-cfn-bootstrap.html"
@@ -336,8 +344,8 @@
     {
       "no": 27,
       "name": "Office LTSC 2024",
-      "version": "バージョン 2611（ビルド 20625.20232）",
-      "releaseDate": "2026/12/14",
+      "version": "バージョン 2611（ビルド 20625.20254）",
+      "releaseDate": "2026/12/18",
       "sources": [
         {
           "label": "Microsoft公式Office LTSC 2024更新履歴",
@@ -348,8 +356,8 @@
     {
       "no": 28,
       "name": "Microsoft Edge【Stableチャネル】",
-      "version": "159.0.4402.55（Stable）",
-      "releaseDate": "2026/12/10",
+      "version": "159.0.4402.72（Stable）",
+      "releaseDate": "2026/12/18",
       "sources": [
         {
           "label": "Microsoft公式Stableリリースノート",
