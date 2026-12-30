@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T13:08:52+09:00",
+  "checkedAt": "2026-12-30T11:30:10+09:00",
   "items": [
     {
       "no": 1,
@@ -144,12 +144,12 @@
     {
       "no": 12,
       "name": "AWS Command Line Interface v2",
-      "version": "2.44.9（Windows用64ビットMSIの提供案内も確認）",
-      "releaseDate": "2026/12/28",
+      "version": "2.44.10（Windows用64ビットMSIの提供案内も確認）",
+      "releaseDate": "2026/12/29",
       "sources": [
         {
           "label": "AWS公式タグ",
-          "url": "https://github.com/aws/aws-cli/releases/tag/2.44.9"
+          "url": "https://github.com/aws/aws-cli/releases/tag/2.44.10"
         },
         {
           "label": "AWS公式変更履歴",
@@ -220,12 +220,12 @@
     {
       "no": 17,
       "name": "Tera Term",
-      "version": "5.7.2",
-      "releaseDate": "2026/12/07",
+      "version": "5.7.3",
+      "releaseDate": "2026/12/29",
       "sources": [
         {
           "label": "公式GitHubリリース",
-          "url": "https://github.com/TeraTermProject/teraterm/releases/tag/v5.7.2"
+          "url": "https://github.com/TeraTermProject/teraterm/releases/tag/v5.7.3"
         }
       ]
     },
